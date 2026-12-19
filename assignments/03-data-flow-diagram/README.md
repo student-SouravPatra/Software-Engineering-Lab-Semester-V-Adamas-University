@@ -13,9 +13,9 @@ The source presents process **0, Online student registration system**, and three
 - **Admin:** sends “Course setup, fees”; receives “Reports”.
 - **Faculty:** receives “Class list”.
 
-![Context DFD for the OSRS.](../../diagrams/svg/dfd-level-0.svg)
+![Context DFD for the OSRS.](../../assets/diagrams/dfd-level-0.svg)
 
-Editable file: [`dfd-level-0.drawio`](../../diagrams/drawio/dfd-level-0.drawio).
+Editable file: [`dfd-level-0.drawio`](../../assets/source/dfd-level-0.drawio).
 
 ## Level 1 — process decomposition
 
@@ -51,9 +51,9 @@ The redrawn figure uses these source-labelled data flows and directions, based o
 | 1.4 Generate reports | Admin | Reports |
 | 1.4 Generate reports | Faculty | Class list |
 
-![Level 1 DFD for OSRS with the source's four processes, three stores, external entities, and labelled flows.](../../diagrams/svg/dfd-level-1.svg)
+![Level 1 DFD for OSRS with the source's four processes, three stores, external entities, and labelled flows.](../../assets/diagrams/dfd-level-1.svg)
 
-Editable file: [`dfd-level-1.drawio`](../../diagrams/drawio/dfd-level-1.drawio).
+Editable file: [`dfd-level-1.drawio`](../../assets/source/dfd-level-1.drawio).
 
 ## Reading notes
 

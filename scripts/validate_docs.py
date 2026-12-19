@@ -12,12 +12,12 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSIGNMENTS = (
-    "01-online-exam-registration",
-    "02-online-student-registration",
-    "03-data-flow-diagrams",
-    "04-entity-relationship-model",
-    "05-configuration-and-risk",
-    "06-use-case-model",
+    "01-problem-statement",
+    "02-software-requirements-specification",
+    "03-data-flow-diagram",
+    "04-entity-relationship-diagram",
+    "05-configuration-and-risk-management",
+    "06-uml-use-case-diagram",
 )
 DIAGRAMS = (
     "dfd-level-0",
@@ -59,8 +59,8 @@ def validate_markdown_links() -> int:
 def validate_diagrams() -> int:
     graphs: dict[str, dict[str, ET.Element]] = {}
     for stem in DIAGRAMS:
-        svg = ROOT / "diagrams" / "svg" / f"{stem}.svg"
-        drawio = ROOT / "diagrams" / "drawio" / f"{stem}.drawio"
+        svg = ROOT / "assets" / "diagrams" / f"{stem}.svg"
+        drawio = ROOT / "assets" / "source" / f"{stem}.drawio"
         if not svg.is_file() or not drawio.is_file():
             fail(f"missing SVG/Draw.io pair for {stem}")
         try:
@@ -78,9 +78,9 @@ def validate_diagrams() -> int:
         if graph_root is None:
             fail(f"{drawio.relative_to(ROOT)} has no editable graph model")
         graphs[stem] = {cell.get("id", ""): cell for cell in graph_root.findall("mxCell")}
-    if len(list((ROOT / "diagrams" / "svg").glob("*.svg"))) != len(DIAGRAMS):
+    if len(list((ROOT / "assets" / "diagrams").glob("*.svg"))) != len(DIAGRAMS):
         fail("unexpected SVG count; expected exactly five canonical diagrams")
-    if len(list((ROOT / "diagrams" / "drawio").glob("*.drawio"))) != len(DIAGRAMS):
+    if len(list((ROOT / "assets" / "source").glob("*.drawio"))) != len(DIAGRAMS):
         fail("unexpected Draw.io count; expected exactly five editable sources")
 
     def assert_edges(stem: str, expected: dict[tuple[str, str], str]) -> None:
@@ -201,6 +201,13 @@ def validate_pdf() -> None:
     data = pdfs[0].read_bytes()
     if not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
         fail("published PDF header or trailer is invalid")
+    try:
+        from pypdf import PdfReader
+        page_count = len(PdfReader(str(pdfs[0])).pages)
+    except ImportError:
+        page_count = len(re.findall(rb"/Type\s*/Page(?!s)", data))
+    if page_count != 13:
+        fail(f"published PDF has {page_count} pages; expected exactly 13")
 
 
 def main() -> None:

@@ -24,9 +24,9 @@ The source boundary is titled **Online Exam Registration System**.
 
 The last line joins two use cases but has no `<<include>>`, `<<extend>>`, or other relationship label in the source. It is preserved as an unlabeled association line, not interpreted as valid UML semantics. The source shows no Student connection to Generate Admit Card and no direct Payment Gateway connection to Make Payment; those links are not added.
 
-![Online Exam Registration System use-case diagram preserving the source actors, use cases, and observed connections.](../../diagrams/svg/exam-registration-use-case.svg)
+![Online Exam Registration System use-case diagram preserving the source actors, use cases, and observed connections.](../../assets/diagrams/exam-registration-use-case.svg)
 
-Editable file: [`exam-registration-use-case.drawio`](../../diagrams/drawio/exam-registration-use-case.drawio).
+Editable file: [`exam-registration-use-case.drawio`](../../assets/source/exam-registration-use-case.drawio).
 
 ## Editorial observation
 

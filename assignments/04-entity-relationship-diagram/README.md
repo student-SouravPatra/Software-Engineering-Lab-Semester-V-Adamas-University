@@ -23,9 +23,9 @@ The source draws double ellipses around **StudentID**, **Email**, **ExamCode**, 
 | OBTAINS | STUDENT — RESULT | 1:N | None shown |
 | GENERATES | EXAM — RESULT | 1:N | None shown |
 
-![Chen-style ER diagram preserving the source entities, attributes, relationship names and cardinalities.](../../diagrams/svg/exam-registration-er.svg)
+![Chen-style ER diagram preserving the source entities, attributes, relationship names and cardinalities.](../../assets/diagrams/exam-registration-er.svg)
 
-Editable file: [`exam-registration-er.drawio`](../../diagrams/drawio/exam-registration-er.drawio).
+Editable file: [`exam-registration-er.drawio`](../../assets/source/exam-registration-er.drawio).
 
 ## Editorial observation
 

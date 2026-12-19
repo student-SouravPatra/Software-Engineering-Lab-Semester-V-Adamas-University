@@ -1,5 +1,13 @@
 # Keep the supplied source copy private; publish only the curated document under documents/.
 /Software_Engineering_Lab(1).pdf
+/Software_Engineering_Lab_Final.pdf
+/Software_Engineering_Lab*.pdf
+/documents/*.pdf.tmp
+
+# Only the canonical public PDF is publishable.
+*.pdf
+!documents/
+!documents/software-engineering-lab.pdf
 
 # Local editor and operating-system artifacts
 .DS_Store

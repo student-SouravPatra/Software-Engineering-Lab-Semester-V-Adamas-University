@@ -57,6 +57,21 @@ The six source measures are retained:
 5. Provide proper error messages and payment-verification facilities.
 6. Ensure backup power and internet facilities for uninterrupted services.
 
+## Illustrative Git change-control workflow
+
+The following Mermaid workflow is a current-repository example for a proposed change. It supplements rather than reproduces the handout's SCM terminology.
+
+```mermaid
+flowchart LR
+    A[Change request] --> B[Impact and risk review]
+    B --> C{Approve baseline change?}
+    C -- No --> D[Return for revision]
+    C -- Yes --> E[Create branch]
+    E --> F[Implement and validate]
+    F --> G[Review and audit]
+    G --> H[Merge and tag release]
+```
+
 ## Risk rating key
 
 | Source rating | Score range | Source action | Source colour |
@@ -93,9 +108,9 @@ Exact source matrix values and rating categories:
 | Possible | **2 — Low** (green) | **5 — Medium** (yellow) | **8 — High** (orange) | **11 — Extreme** (red) |
 | Probable | **3 — Medium** (yellow) | **7 — High** (orange) | **9 — High** (orange) | **12 — Extreme** (red) |
 
-![Source risk matrix reproduced with its four severity columns, three likelihood rows, exact values, rating labels, and redundant color/text cues.](../../diagrams/svg/risk-matrix.svg)
+![Source risk matrix reproduced with its four severity columns, three likelihood rows, exact values, rating labels, and redundant color/text cues.](../../assets/diagrams/risk-matrix.svg)
 
-Editable file: [`risk-matrix.drawio`](../../diagrams/drawio/risk-matrix.drawio).
+Editable file: [`risk-matrix.drawio`](../../assets/source/risk-matrix.drawio).
 
 ## Source reconciliation and current-practice boundary
 

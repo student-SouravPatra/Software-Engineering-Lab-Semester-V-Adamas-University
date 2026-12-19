@@ -37,4 +37,4 @@ Severity is arranged across four columns (Acceptable, Tolerable, Undesirable, In
 
 ## Files
 
-Each canonical figure has one SVG in [`../diagrams/svg/`](../diagrams/svg/) and one corresponding editable Draw.io file in [`../diagrams/drawio/`](../diagrams/drawio/). The SVGs use title/description metadata and text labels so the key meaning is not conveyed by color alone.
+Each canonical figure has one SVG in [`../assets/diagrams/`](../assets/diagrams/) and one corresponding editable Draw.io file in [`../assets/source/`](../assets/source/). The SVGs use title/description metadata and text labels so the key meaning is not conveyed by color alone.
