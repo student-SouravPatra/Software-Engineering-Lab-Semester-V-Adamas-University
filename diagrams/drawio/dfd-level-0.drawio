@@ -1,0 +1,18 @@
+<mxfile host="app.diagrams.net" modified="2026-12-20T00:00:00.000Z" agent="Copilot" version="24.7.17" type="device">
+  <diagram id="dfd-level-0" name="Level 0 DFD">
+    <mxGraphModel dx="1200" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="student" value="Student" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef5f8;strokeColor=#315b73;fontStyle=1;fontSize=18;" vertex="1" parent="1"><mxGeometry x="70" y="270" width="200" height="78" as="geometry"/></mxCell>
+        <mxCell id="system" value="0&lt;br&gt;Online student&lt;br&gt;registration system" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e7f2ef;strokeColor=#267b68;fontSize=17;" vertex="1" parent="1"><mxGeometry x="468" y="168" width="264" height="264" as="geometry"/></mxCell>
+        <mxCell id="admin" value="Admin" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef5f8;strokeColor=#315b73;fontStyle=1;fontSize=18;" vertex="1" parent="1"><mxGeometry x="985" y="92" width="175" height="76" as="geometry"/></mxCell>
+        <mxCell id="faculty" value="Faculty" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef5f8;strokeColor=#315b73;fontStyle=1;fontSize=18;" vertex="1" parent="1"><mxGeometry x="985" y="440" width="175" height="76" as="geometry"/></mxCell>
+        <mxCell id="f1" value="Registration, course selection" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#315b73;endArrow=block;endFill=1;fontStyle=2;" edge="1" parent="1" source="student" target="system"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2" value="Confirmation, status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#315b73;endArrow=block;endFill=1;fontStyle=2;" edge="1" parent="1" source="system" target="student"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f3" value="Course setup, fees" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#315b73;endArrow=block;endFill=1;fontStyle=2;" edge="1" parent="1" source="admin" target="system"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f4" value="Reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#315b73;endArrow=block;endFill=1;fontStyle=2;" edge="1" parent="1" source="system" target="admin"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f5" value="Class list" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#315b73;endArrow=block;endFill=1;fontStyle=2;" edge="1" parent="1" source="system" target="faculty"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

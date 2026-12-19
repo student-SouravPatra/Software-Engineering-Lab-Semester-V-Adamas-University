@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
+  <title id="title">Risk assessment matrix — Online Exam Registration System</title>
+  <desc id="desc">The source rating key is Low 0–2, OK TO PROCEED, green; Medium 3–6, TAKE MITIGATION EFFORTS, yellow; High 7–10, SEEK SUPPORT, orange; Extreme 11–12, PLACE EVENT ON HOLD, red. The three likelihood rows by four severity columns contain values 1,4,6,10; 2,5,8,11; and 3,7,9,12 respectively.</desc>
+  <defs>
+    <style>
+      .heading{font:700 26px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .keyhead{font:700 17px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .keyrange{font:700 19px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .action{font:700 12px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .axis{font:700 18px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .desc{font:12px Arial,sans-serif;fill:#25333a;text-anchor:middle}
+      .rowhead{font:700 16px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .cellrating{font:700 18px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .score{font:700 20px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .grid{stroke:#394b54;stroke-width:2}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1438" height="918" rx="18" fill="#fff" stroke="#d4dee3" stroke-width="2"/>
+  <text class="heading" x="720" y="48">RISK ASSESSMENT MATRIX — ONLINE EXAM REGISTRATION SYSTEM</text>
+  <rect x="32" y="78" width="220" height="126" fill="#f3f6f7" class="grid"/>
+  <text class="keyhead" x="142" y="132">RISK RATING</text><text class="keyhead" x="142" y="156">KEY</text>
+  <rect x="252" y="78" width="285" height="126" fill="#a8c94b" class="grid"/>
+  <text class="keyhead" x="394" y="108">LOW</text><text class="keyrange" x="394" y="140">0 – 2</text><text class="action" x="394" y="177">OK TO PROCEED</text>
+  <rect x="537" y="78" width="285" height="126" fill="#f6df5d" class="grid"/>
+  <text class="keyhead" x="679" y="108">MEDIUM</text><text class="keyrange" x="679" y="140">3 – 6</text><text class="action" x="679" y="173">TAKE MITIGATION EFFORTS</text>
+  <rect x="822" y="78" width="285" height="126" fill="#f3a347" class="grid"/>
+  <text class="keyhead" x="964" y="108">HIGH</text><text class="keyrange" x="964" y="140">7 – 10</text><text class="action" x="964" y="177">SEEK SUPPORT</text>
+  <rect x="1107" y="78" width="300" height="126" fill="#e7838c" class="grid"/>
+  <text class="keyhead" x="1257" y="108">EXTREME</text><text class="keyrange" x="1257" y="140">11 – 12</text><text class="action" x="1257" y="173">PLACE EVENT ON HOLD</text>
+  <text class="axis" x="825" y="246">SEVERITY</text>
+  <rect x="252" y="260" width="288" height="128" fill="#f3f6f7" class="grid"/>
+  <rect x="540" y="260" width="288" height="128" fill="#f3f6f7" class="grid"/>
+  <rect x="828" y="260" width="288" height="128" fill="#f3f6f7" class="grid"/>
+  <rect x="1116" y="260" width="291" height="128" fill="#f3f6f7" class="grid"/>
+  <rect x="32" y="260" width="220" height="128" fill="#f3f6f7" class="grid"/>
+  <text class="rowhead" x="396" y="304">ACCEPTABLE</text><text class="desc" x="396" y="342"><tspan x="396">LITTLE TO NO EFFECT</tspan><tspan x="396" dy="17">ON EVENT</tspan></text>
+  <text class="rowhead" x="684" y="304">TOLERABLE</text><text class="desc" x="684" y="335"><tspan x="684">EFFECTS ARE FELT, BUT</tspan><tspan x="684" dy="16">NOT CRITICAL TO</tspan><tspan x="684" dy="16">OUTCOME</tspan></text>
+  <text class="rowhead" x="972" y="304">UNDESIRABLE</text><text class="desc" x="972" y="335"><tspan x="972">SERIOUS IMPACT TO THE</tspan><tspan x="972" dy="16">COURSE OF ACTION</tspan><tspan x="972" dy="16">AND OUTCOME</tspan></text>
+  <text class="rowhead" x="1261" y="304">INTOLERABLE</text><text class="desc" x="1261" y="342"><tspan x="1261">COULD RESULT IN</tspan><tspan x="1261" dy="17">DISASTER</tspan></text>
+  <text class="axis" transform="translate(82 565) rotate(-90)">LIKELIHOOD</text>
+  <!-- Improbable row -->
+  <rect x="32" y="388" width="220" height="158" fill="#f3f6f7" class="grid"/>
+  <text class="rowhead" x="142" y="436">IMPROBABLE</text><text class="desc" x="142" y="472"><tspan x="142">RISK IS UNLIKELY</tspan><tspan x="142" dy="17">TO OCCUR</tspan></text>
+  <rect x="252" y="388" width="288" height="158" fill="#a8c94b" class="grid"/><text class="cellrating" x="396" y="443">LOW</text><text class="score" x="396" y="488">1</text>
+  <rect x="540" y="388" width="288" height="158" fill="#f6df5d" class="grid"/><text class="cellrating" x="684" y="443">MEDIUM</text><text class="score" x="684" y="488">4</text>
+  <rect x="828" y="388" width="288" height="158" fill="#f6df5d" class="grid"/><text class="cellrating" x="972" y="443">MEDIUM</text><text class="score" x="972" y="488">6</text>
+  <rect x="1116" y="388" width="291" height="158" fill="#f3a347" class="grid"/><text class="cellrating" x="1261" y="443">HIGH</text><text class="score" x="1261" y="488">10</text>
+  <!-- Possible row -->
+  <rect x="32" y="546" width="220" height="158" fill="#f3f6f7" class="grid"/>
+  <text class="rowhead" x="142" y="594">POSSIBLE</text><text class="desc" x="142" y="630"><tspan x="142">RISK WILL LIKELY</tspan><tspan x="142" dy="17">OCCUR</tspan></text>
+  <rect x="252" y="546" width="288" height="158" fill="#a8c94b" class="grid"/><text class="cellrating" x="396" y="601">LOW</text><text class="score" x="396" y="646">2</text>
+  <rect x="540" y="546" width="288" height="158" fill="#f6df5d" class="grid"/><text class="cellrating" x="684" y="601">MEDIUM</text><text class="score" x="684" y="646">5</text>
+  <rect x="828" y="546" width="288" height="158" fill="#f3a347" class="grid"/><text class="cellrating" x="972" y="601">HIGH</text><text class="score" x="972" y="646">8</text>
+  <rect x="1116" y="546" width="291" height="158" fill="#e7838c" class="grid"/><text class="cellrating" x="1261" y="601">EXTREME</text><text class="score" x="1261" y="646">11</text>
+  <!-- Probable row -->
+  <rect x="32" y="704" width="220" height="158" fill="#f3f6f7" class="grid"/>
+  <text class="rowhead" x="142" y="752">PROBABLE</text><text class="desc" x="142" y="788"><tspan x="142">RISK WILL</tspan><tspan x="142" dy="17">OCCUR</tspan></text>
+  <rect x="252" y="704" width="288" height="158" fill="#f6df5d" class="grid"/><text class="cellrating" x="396" y="759">MEDIUM</text><text class="score" x="396" y="804">3</text>
+  <rect x="540" y="704" width="288" height="158" fill="#f3a347" class="grid"/><text class="cellrating" x="684" y="759">HIGH</text><text class="score" x="684" y="804">7</text>
+  <rect x="828" y="704" width="288" height="158" fill="#f3a347" class="grid"/><text class="cellrating" x="972" y="759">HIGH</text><text class="score" x="972" y="804">9</text>
+  <rect x="1116" y="704" width="291" height="158" fill="#e7838c" class="grid"/><text class="cellrating" x="1261" y="759">EXTREME</text><text class="score" x="1261" y="804">12</text>
+</svg>

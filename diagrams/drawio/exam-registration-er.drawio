@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net" modified="2026-12-20T00:00:00.000Z" agent="Copilot" version="24.7.17" type="device">
+  <diagram id="exam-registration-er" name="Exam Registration ER">
+    <mxGraphModel dx="1440" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="student" value="STUDENT" style="whiteSpace=wrap;html=1;fillColor=#eef5f8;strokeColor=#315b73;fontStyle=1;fontSize=18;" vertex="1" parent="1"><mxGeometry x="260" y="345" width="200" height="70" as="geometry"/></mxCell>
+        <mxCell id="exam" value="EXAM" style="whiteSpace=wrap;html=1;fillColor=#eef5f8;strokeColor=#315b73;fontStyle=1;fontSize=18;" vertex="1" parent="1"><mxGeometry x="880" y="345" width="200" height="70" as="geometry"/></mxCell>
+        <mxCell id="result" value="RESULT" style="whiteSpace=wrap;html=1;fillColor=#eef5f8;strokeColor=#315b73;fontStyle=1;fontSize=18;" vertex="1" parent="1"><mxGeometry x="620" y="630" width="200" height="70" as="geometry"/></mxCell>
+        <mxCell id="registers" value="REGISTERS" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f4f0e5;strokeColor=#a77b2d;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="655" y="340" width="130" height="80" as="geometry"/></mxCell>
+        <mxCell id="obtains" value="OBTAINS" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f4f0e5;strokeColor=#a77b2d;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="295" y="520" width="130" height="60" as="geometry"/></mxCell>
+        <mxCell id="generates" value="GENERATES" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f4f0e5;strokeColor=#a77b2d;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="915" y="520" width="130" height="60" as="geometry"/></mxCell>
+        <mxCell id="studentid" value="StudentID" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="127" y="193" width="156" height="64" as="geometry"/></mxCell>
+        <mxCell id="studentid-inner" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="133" y="199" width="144" height="52" as="geometry"/></mxCell>
+        <mxCell id="name" value="Name" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="287" y="193" width="146" height="64" as="geometry"/></mxCell>
+        <mxCell id="email" value="Email" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="447" y="193" width="146" height="64" as="geometry"/></mxCell>
+        <mxCell id="email-inner" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="453" y="199" width="134" height="52" as="geometry"/></mxCell>
+        <mxCell id="regdate" value="RegDate" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="647" y="193" width="146" height="64" as="geometry"/></mxCell>
+        <mxCell id="examcode" value="ExamCode" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="855" y="193" width="150" height="64" as="geometry"/></mxCell>
+        <mxCell id="examcode-inner" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="861" y="199" width="138" height="52" as="geometry"/></mxCell>
+        <mxCell id="examname" value="ExamName" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="1012" y="193" width="156" height="64" as="geometry"/></mxCell>
+        <mxCell id="date" value="Date" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="1182" y="193" width="136" height="64" as="geometry"/></mxCell>
+        <mxCell id="resultid" value="ResultID" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="488" y="750" width="144" height="60" as="geometry"/></mxCell>
+        <mxCell id="resultid-inner" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="494" y="756" width="132" height="48" as="geometry"/></mxCell>
+        <mxCell id="marks" value="Marks" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="648" y="750" width="144" height="60" as="geometry"/></mxCell>
+        <mxCell id="grade" value="Grade" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#52616b;" vertex="1" parent="1"><mxGeometry x="808" y="750" width="144" height="60" as="geometry"/></mxCell>
+        <mxCell id="t1" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="student" target="registers"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t2" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="registers" target="exam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t3" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="student" target="obtains"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t4" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="obtains" target="result"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t5" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="exam" target="generates"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t6" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="generates" target="result"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t7" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="studentid" target="student"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t8" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="name" target="student"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t9" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="email" target="student"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t10" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="regdate" target="registers"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t11" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="examcode" target="exam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t12" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="examname" target="exam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t13" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="date" target="exam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t14" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="resultid" target="result"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t15" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="marks" target="result"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="t16" value="" style="endArrow=none;html=1;strokeColor=#52616b;" edge="1" parent="1" source="grade" target="result"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c1" value="M" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="555" y="345" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="c2" value="N" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="815" y="345" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="c3" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="370" y="485" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="c4" value="N" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="525" y="625" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="c5" value="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="990" y="485" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="c6" value="N" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="865" y="625" width="30" height="30" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+  <title id="title">Chen ER diagram — Online Exam Registration System</title>
+  <desc id="desc">STUDENT has StudentID, Name, and Email; EXAM has ExamCode, ExamName, and Date; RESULT has ResultID, Marks, and Grade. REGISTERS connects STUDENT and EXAM as M:N and has RegDate. OBTAINS connects STUDENT to RESULT as 1:N. GENERATES connects EXAM to RESULT as 1:N. Double ellipses are retained on StudentID, Email, ExamCode, and ResultID as drawn in the source.</desc>
+  <defs>
+    <style>
+      .entity{fill:#eef5f8;stroke:#315b73;stroke-width:3}.relationship{fill:#f4f0e5;stroke:#a77b2d;stroke-width:3}
+      .attribute{fill:#fff;stroke:#52616b;stroke-width:2.5}.line{stroke:#52616b;stroke-width:2.5;fill:none}
+      .entitytext{font:700 22px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .reltext{font:700 17px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .attrtext{font:17px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .card{font:700 18px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .heading{font:700 24px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1438" height="818" rx="18" fill="#fff" stroke="#d4dee3" stroke-width="2"/>
+  <text class="heading" x="720" y="45">Online Exam Registration System</text>
+  <!-- Relationship and attribute connectors -->
+  <path class="line" d="M460 380 L655 380 M785 380 L880 380"/>
+  <path class="line" d="M286 345 L217 257 M360 345 L360 257 M435 345 L512 257"/>
+  <path class="line" d="M930 345 L930 257 M1080 345 L1090 257 M1080 345 L1250 257"/>
+  <path class="line" d="M720 340 L720 257"/>
+  <path class="line" d="M360 415 L360 520 M360 580 L360 660 M980 415 L980 520 M980 580 L980 660"/>
+  <path class="line" d="M620 675 L560 750 M720 700 L720 750 M820 675 L880 750"/>
+  <path class="line" d="M360 660 L620 660 M820 660 L980 660"/>
+  <!-- Entities -->
+  <rect class="entity" x="260" y="345" width="200" height="70"/>
+  <text class="entitytext" x="360" y="389">STUDENT</text>
+  <rect class="entity" x="880" y="345" width="200" height="70"/>
+  <text class="entitytext" x="980" y="389">EXAM</text>
+  <rect class="entity" x="620" y="630" width="200" height="70"/>
+  <text class="entitytext" x="720" y="674">RESULT</text>
+  <!-- Relationships -->
+  <polygon class="relationship" points="720,340 785,380 720,420 655,380"/>
+  <text class="reltext" x="720" y="386">REGISTERS</text>
+  <polygon class="relationship" points="360,520 425,550 360,580 295,550"/>
+  <text class="reltext" x="360" y="555">OBTAINS</text>
+  <polygon class="relationship" points="980,520 1045,550 980,580 915,550"/>
+  <text class="reltext" x="980" y="555">GENERATES</text>
+  <!-- Attributes -->
+  <ellipse class="attribute" cx="205" cy="225" rx="78" ry="32"/><ellipse class="line" cx="205" cy="225" rx="72" ry="27"/>
+  <text class="attrtext" x="205" y="231" font-weight="700">StudentID</text>
+  <ellipse class="attribute" cx="360" cy="225" rx="73" ry="32"/><text class="attrtext" x="360" y="231">Name</text>
+  <ellipse class="attribute" cx="520" cy="225" rx="73" ry="32"/><ellipse class="line" cx="520" cy="225" rx="67" ry="27"/>
+  <text class="attrtext" x="520" y="231" font-weight="700">Email</text>
+  <ellipse class="attribute" cx="720" cy="225" rx="73" ry="32"/><text class="attrtext" x="720" y="231">RegDate</text>
+  <ellipse class="attribute" cx="930" cy="225" rx="75" ry="32"/><ellipse class="line" cx="930" cy="225" rx="69" ry="27"/>
+  <text class="attrtext" x="930" y="231" font-weight="700">ExamCode</text>
+  <ellipse class="attribute" cx="1090" cy="225" rx="78" ry="32"/><text class="attrtext" x="1090" y="231">ExamName</text>
+  <ellipse class="attribute" cx="1250" cy="225" rx="68" ry="32"/><text class="attrtext" x="1250" y="231">Date</text>
+  <ellipse class="attribute" cx="560" cy="780" rx="72" ry="30"/><ellipse class="line" cx="560" cy="780" rx="66" ry="25"/>
+  <text class="attrtext" x="560" y="786" font-weight="700">ResultID</text>
+  <ellipse class="attribute" cx="720" cy="780" rx="72" ry="30"/><text class="attrtext" x="720" y="786">Marks</text>
+  <ellipse class="attribute" cx="880" cy="780" rx="72" ry="30"/><text class="attrtext" x="880" y="786">Grade</text>
+  <!-- Source cardinalities -->
+  <text class="card" x="570" y="365">M</text><text class="card" x="835" y="365">N</text>
+  <text class="card" x="380" y="500">1</text><text class="card" x="540" y="642">N</text>
+  <text class="card" x="1000" y="500">1</text><text class="card" x="875" y="642">N</text>
+</svg>

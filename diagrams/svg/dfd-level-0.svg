@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Level 0 data-flow diagram — Online Student Registration System</title>
+  <desc id="desc">Student sends registration and course selection and receives confirmation and status. Admin sends course setup and fees and receives reports. Faculty receives a class list from process 0, Online student registration system.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#315b73"/></marker>
+    <style>
+      .entity{fill:#eef5f8;stroke:#315b73;stroke-width:3}.process{fill:#e7f2ef;stroke:#267b68;stroke-width:3}
+      .edge{fill:none;stroke:#315b73;stroke-width:2.5;marker-end:url(#arrow)}
+      .label{font:italic 18px Arial,sans-serif;fill:#25333a}.node{font:700 23px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .sub{font:20px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="618" rx="18" fill="#fff" stroke="#d4dee3" stroke-width="2"/>
+  <path class="edge" d="M270 286 L470 286"/>
+  <path class="edge" d="M470 326 L270 326"/>
+  <path class="edge" d="M985 118 L730 210"/>
+  <path class="edge" d="M730 250 L985 160"/>
+  <path class="edge" d="M730 371 L985 470"/>
+  <rect class="entity" x="70" y="270" width="200" height="78" rx="3"/>
+  <text class="node" x="170" y="318">Student</text>
+  <circle class="process" cx="600" cy="300" r="132"/>
+  <text class="sub" x="600" y="250">0</text>
+  <text class="sub" x="600" y="302">Online student</text>
+  <text class="sub" x="600" y="330">registration system</text>
+  <rect class="entity" x="985" y="92" width="175" height="76" rx="3"/>
+  <text class="node" x="1072" y="139">Admin</text>
+  <rect class="entity" x="985" y="440" width="175" height="76" rx="3"/>
+  <text class="node" x="1072" y="487">Faculty</text>
+  <text class="label" x="369" y="266" text-anchor="middle" font-size="16"><tspan x="369">Registration,</tspan><tspan x="369" dy="20">course selection</tspan></text>
+  <text class="label" x="369" y="343" text-anchor="middle" font-size="16"><tspan x="369">Confirmation,</tspan><tspan x="369" dy="20">status</tspan></text>
+  <text class="label" x="858" y="126" text-anchor="middle">Course setup, fees</text>
+  <text class="label" x="855" y="205" text-anchor="middle">Reports</text>
+  <text class="label" x="859" y="440" text-anchor="middle">Class list</text>
+</svg>

@@ -1,0 +1,14 @@
+# Keep the supplied source copy private; publish only the curated document under documents/.
+/Software_Engineering_Lab(1).pdf
+
+# Local editor and operating-system artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+~$*
+
+# Python caches
+__pycache__/
+*.py[cod]

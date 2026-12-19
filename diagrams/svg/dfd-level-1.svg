@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Level 1 data-flow diagram — Online Student Registration System</title>
+  <desc id="desc">Four processes: 1.1 Register student, 1.2 Manage enrollment, 1.3 Process payment, and 1.4 Generate reports. Stores are D1 Student DB, D2 Course DB, and D3 Payment DB. The diagram shows source-labelled flows among Student, Admin, Faculty, processes, and stores.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#315b73"/></marker>
+    <style>
+      .entity{fill:#eef5f8;stroke:#315b73;stroke-width:3}.process{fill:#e7f2ef;stroke:#267b68;stroke-width:3}
+      .store{fill:#fff;stroke:#52616b;stroke-width:2.5}.edge{fill:none;stroke:#315b73;stroke-width:2.5;marker-end:url(#arrow)}
+      .label{font:italic 17px Arial,sans-serif;fill:#25333a}.node{font:700 21px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .proc{font:19px Arial,sans-serif;fill:#17252d;text-anchor:middle}.storelabel{font:700 17px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1498" height="1118" rx="18" fill="#fff" stroke="#d4dee3" stroke-width="2"/>
+  <!-- Source-labelled flows; reciprocal pairs are shown as separate directed arrows. -->
+  <path class="edge" d="M225 175 C260 175 260 195 300 205"/>
+  <path class="edge" d="M300 245 C260 260 260 235 225 230"/>
+  <path class="edge" d="M225 155 C470 92 640 92 800 158"/>
+  <path class="edge" d="M800 198 C615 135 455 135 225 195"/>
+  <path class="edge" d="M1200 165 L1040 195"/>
+  <path class="edge" d="M370 290 L370 410"/>
+  <path class="edge" d="M930 290 L930 410"/>
+  <path class="edge" d="M430 465 C590 535 770 570 880 620"/>
+  <path class="edge" d="M225 790 C260 790 265 775 300 775"/>
+  <path class="edge" d="M300 820 C260 835 260 820 225 820"/>
+  <path class="edge" d="M370 850 L500 950"/>
+  <path class="edge" d="M620 965 L860 700"/>
+  <path class="edge" d="M1035 655 L1200 600"/>
+  <path class="edge" d="M1035 690 L1200 835"/>
+  <rect class="entity" x="70" y="145" width="155" height="76" rx="3"/>
+  <text class="node" x="147" y="191">Student</text>
+  <rect class="entity" x="1200" y="128" width="190" height="76" rx="3"/>
+  <text class="node" x="1295" y="174">Admin</text>
+  <circle class="process" cx="370" cy="235" r="82"/>
+  <text class="proc" x="370" y="222">1.1</text><text class="proc" x="370" y="248">Register</text><text class="proc" x="370" y="272">student</text>
+  <circle class="process" cx="930" cy="220" r="82"/>
+  <text class="proc" x="930" y="207">1.2</text><text class="proc" x="930" y="233">Manage</text><text class="proc" x="930" y="257">enrollment</text>
+  <rect class="store" x="285" y="410" width="170" height="57"/>
+  <path d="M285 426H455" stroke="#52616b" stroke-width="2"/>
+  <text class="storelabel" x="370" y="449">D1 Student DB</text>
+  <rect class="store" x="845" y="410" width="170" height="57"/>
+  <path d="M845 426H1015" stroke="#52616b" stroke-width="2"/>
+  <text class="storelabel" x="930" y="449">D2 Course DB</text>
+  <circle class="process" cx="370" cy="790" r="82"/>
+  <text class="proc" x="370" y="778">1.3</text><text class="proc" x="370" y="805">Process</text><text class="proc" x="370" y="829">payment</text>
+  <rect class="entity" x="70" y="760" width="155" height="76" rx="3"/>
+  <text class="node" x="147" y="806">Student</text>
+  <rect class="store" x="500" y="950" width="240" height="57"/>
+  <path d="M500 966H740" stroke="#52616b" stroke-width="2"/>
+  <text class="storelabel" x="620" y="989">D3 Payment DB</text>
+  <circle class="process" cx="930" cy="655" r="105"/>
+  <text class="proc" x="930" y="640">1.4</text><text class="proc" x="930" y="668">Generate</text><text class="proc" x="930" y="694">reports</text>
+  <rect class="entity" x="1200" y="555" width="190" height="76" rx="3"/>
+  <text class="node" x="1295" y="601">Admin</text>
+  <rect class="entity" x="1200" y="800" width="190" height="76" rx="3"/>
+  <text class="node" x="1295" y="846">Faculty</text>
+  <text class="label" x="262" y="128" text-anchor="middle">Personal details</text>
+  <text class="label" x="260" y="342" text-anchor="middle">Confirmation</text>
+  <text class="label" x="505" y="104" text-anchor="middle">Course selection</text>
+  <text class="label" x="512" y="166" text-anchor="middle">Enrollment status</text>
+  <text class="label" x="1115" y="151" text-anchor="middle">Course offerings</text>
+  <text class="label" x="396" y="350">Student record</text>
+  <text class="label" x="898" y="350">Course data</text>
+  <text class="label" x="665" y="560" text-anchor="middle">Student data</text>
+  <text class="label" x="278" y="750" text-anchor="end">Payment details</text>
+  <text class="label" x="278" y="855" text-anchor="end">Receipt</text>
+  <text class="label" x="430" y="916" text-anchor="middle">Payment record</text>
+  <text class="label" x="744" y="825" text-anchor="middle">Payment data</text>
+  <text class="label" x="1110" y="555" text-anchor="middle">Reports</text>
+  <text class="label" x="1110" y="775" text-anchor="middle">Class list</text>
+</svg>

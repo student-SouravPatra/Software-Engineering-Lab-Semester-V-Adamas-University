@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 980" role="img" aria-labelledby="title desc">
+  <title id="title">Use-case diagram — Online Exam Registration System</title>
+  <desc id="desc">Actors are Student, Admin, and Payment Gateway. Student is associated with Register, Login, Apply for Exam, Make Payment, Reschedule Exam, View Result, and Download Admit Card. Admin is associated with Verify Registration, Upload Result, Approve or Reject Payment, and Manage Exam. Payment Gateway is associated with Generate Admit Card. The source also draws an unlabeled line from Make Payment to Generate Admit Card.</desc>
+  <defs>
+    <style>
+      .boundary{fill:#fff;stroke:#52616b;stroke-width:3}.usecase{fill:#f3f8f6;stroke:#267b68;stroke-width:2.5}
+      .actor{stroke:#315b73;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .association{stroke:#315b73;stroke-width:2.2;fill:none}.inter{stroke:#a77b2d;stroke-width:2.5;fill:none}
+      .actorlabel{font:700 21px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+      .label{font:18px Arial,sans-serif;fill:#17252d;text-anchor:middle}.title{font:700 27px Arial,sans-serif;fill:#17252d;text-anchor:middle}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1498" height="978" rx="18" fill="#fff" stroke="#d4dee3" stroke-width="2"/>
+  <rect class="boundary" x="325" y="85" width="860" height="820"/>
+  <text class="title" x="755" y="130">Online Exam Registration System</text>
+  <!-- Actor associations and the one unlabeled use-case-to-use-case line are behind the ellipses. -->
+  <path class="association" d="M250 475 L325 475"/>
+  <path class="association" d="M325 475 L445 220 M325 475 L445 320 M325 475 L445 420 M325 475 L445 520 M325 475 L445 620 M325 475 L445 720 M325 475 L445 820"/>
+  <path class="association" d="M1250 440 L1185 255 M1250 440 L1185 365 M1250 440 L1185 475 M1250 440 L1185 585"/>
+  <path class="association" d="M1250 760 L1185 760"/>
+  <path class="inter" d="M780 520 C875 545 875 730 820 760"/>
+  <!-- Student actor -->
+  <circle cx="190" cy="405" r="24" fill="#fff" stroke="#315b73" stroke-width="4"/>
+  <path class="actor" d="M190 429 L190 510 M145 455 L190 470 L235 455 M190 510 L150 565 M190 510 L230 565"/>
+  <text class="actorlabel" x="190" y="600">Student</text>
+  <!-- Admin actor -->
+  <circle cx="1290" cy="365" r="24" fill="#fff" stroke="#315b73" stroke-width="4"/>
+  <path class="actor" d="M1290 389 L1290 470 M1245 415 L1290 430 L1335 415 M1290 470 L1250 525 M1290 470 L1330 525"/>
+  <text class="actorlabel" x="1290" y="565">Admin</text>
+  <!-- Payment gateway actor -->
+  <circle cx="1290" cy="690" r="24" fill="#fff" stroke="#315b73" stroke-width="4"/>
+  <path class="actor" d="M1290 714 L1290 795 M1245 740 L1290 755 L1335 740 M1290 795 L1250 850 M1290 795 L1330 850"/>
+  <text class="actorlabel" x="1290" y="890">Payment Gateway</text>
+  <!-- Student-associated use cases -->
+  <ellipse class="usecase" cx="610" cy="220" rx="165" ry="37"/><text class="label" x="610" y="226">Register</text>
+  <ellipse class="usecase" cx="610" cy="320" rx="165" ry="37"/><text class="label" x="610" y="326">Login</text>
+  <ellipse class="usecase" cx="610" cy="420" rx="165" ry="37"/><text class="label" x="610" y="426">Apply for Exam</text>
+  <ellipse class="usecase" cx="610" cy="520" rx="165" ry="37"/><text class="label" x="610" y="526">Make Payment</text>
+  <ellipse class="usecase" cx="610" cy="620" rx="165" ry="37"/><text class="label" x="610" y="626">Reschedule Exam</text>
+  <ellipse class="usecase" cx="610" cy="720" rx="165" ry="37"/><text class="label" x="610" y="726">View Result</text>
+  <ellipse class="usecase" cx="610" cy="820" rx="165" ry="37"/><text class="label" x="610" y="815"><tspan x="610">Download</tspan><tspan x="610" dy="22">Admit Card</tspan></text>
+  <!-- Admin-associated use cases -->
+  <ellipse class="usecase" cx="1015" cy="255" rx="170" ry="37"/><text class="label" x="1015" y="261">Verify Registration</text>
+  <ellipse class="usecase" cx="1015" cy="365" rx="170" ry="37"/><text class="label" x="1015" y="371">Upload Result</text>
+  <ellipse class="usecase" cx="1015" cy="475" rx="170" ry="42"/><text class="label" x="1015" y="469"><tspan x="1015">Approve / Reject</tspan><tspan x="1015" dy="22">Payment</tspan></text>
+  <ellipse class="usecase" cx="1015" cy="585" rx="170" ry="37"/><text class="label" x="1015" y="591">Manage Exam</text>
+  <ellipse class="usecase" cx="1015" cy="760" rx="170" ry="42"/><text class="label" x="1015" y="754"><tspan x="1015">Generate Admit</tspan><tspan x="1015" dy="22">Card</tspan></text>
+  <text x="870" y="645" font-family="Arial,sans-serif" font-size="14" fill="#7a5a1d">unlabeled source line</text>
+</svg>
