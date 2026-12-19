@@ -1,6 +1,6 @@
 <div align="center">
 
-# Software Engineering Laboratory – Semester V | Adamas University
+# Software Engineering Lab – Semester V | Adamas University
 
 **A source-grounded study of requirements, data-flow and data modelling, configuration planning, risk assessment, and use-case modelling.**
 
